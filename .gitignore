@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Pytest
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Logs
+*.log
+
+# SQLite
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Build
+dist/
+build/
+*.spec
+
+# Python cache
+*.pyo
+*.pyd
+
+# Coverage
+.coverage
+htmlcov/
